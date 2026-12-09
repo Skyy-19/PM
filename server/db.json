@@ -1,0 +1,22 @@
+{
+  "tugas": [
+    {
+      "id": 1,
+      "judul": "Install Ionic CLI",
+      "selesai": true
+    },
+    {
+      "id": 2,
+      "judul": "Buat project Ionic Vue",
+      "selesai": true
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "Fiqi",
+      "password": "061906",
+      "nama": "Fiqi Nugraha Pratama"
+    }
+  ]
+}
